@@ -1,6 +1,8 @@
-v0.6.0: Matching release; standalone builder unchanged except visible version.
+v0.6.4: Folk perk heading clarification. Matching Standalone release. 
 
-v0.6.0: Display version cleanup. Removed the visible Offline v24 label.
+v0.6.1: Matching release; standalone builder unchanged except visible version.
+
+v0.6.1: Display version cleanup. Removed the visible Offline v24 label.
 
 LAND OF EEM STANDALONE CHARACTER BUILDER v0.5.7
 
@@ -54,4 +56,4 @@ Includes the supplied character-sheet template and rule data.
 Third-party library and font notices are in the licenses folder.
 Updated October 7, 2026.
 
-v0.6.0: The Folk portrait cards use the 16 supplied individual WebP illustrations.
+v0.6.1: The Folk portrait cards use the 16 supplied individual WebP illustrations.
