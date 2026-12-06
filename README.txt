@@ -1,5 +1,12 @@
-# v0.5.8 - Release alignment with Owlbear dropdown cache fix (2026-12-05)
-- Matching release, visible standalone version and title set to v0.5.8.
+## v0.5.9 - Supplied Folk portraits (2026-12-06)
+
+- Replaced all 16 Folk selection portraits with the user's individual transparent WebP illustrations.
+- Applies to the standalone and Owlbear-integrated Character Builder.
+- Folk names, cultural descriptions, rule choices, and character data remain unchanged.
+- Kept matching package versions and versioned Owlbear resources to reduce stale caching.
+
+# v0.5.9 - Release alignment with Owlbear dropdown cache fix (2026-12-05)
+- Matching release, visible standalone version and title set to v0.5.9.
 - Standalone creation features and saved character formats unchanged.
 - Owlbear-specific fix: versioned script/module asset URLs prevent the dropdown from showing v0.5.4.
 

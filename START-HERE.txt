@@ -1,6 +1,6 @@
-v0.5.8: Matching release; standalone builder unchanged except visible version.
+v0.5.9: Matching release; standalone builder unchanged except visible version.
 
-v0.5.8: Display version cleanup. Removed the visible Offline v24 label.
+v0.5.9: Display version cleanup. Removed the visible Offline v24 label.
 
 LAND OF EEM STANDALONE CHARACTER BUILDER v0.5.7
 
@@ -53,3 +53,5 @@ Unofficial personal-use builder for Land of Eem by Ben Costa & James Parks.
 Includes the supplied character-sheet template and rule data.
 Third-party library and font notices are in the licenses folder.
 Updated October 7, 2026.
+
+v0.5.9: The Folk portrait cards use the 16 supplied individual WebP illustrations.
