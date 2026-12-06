@@ -1,3 +1,14 @@
+# v0.5.5 — Illustrated Folk selection (2026-12-05)
+
+- Folk selection in the character builder now displays a grid of clickable portrait cards rather than a name-only selector.
+- Each Folk card includes the user's supplied character illustration, starting size and skill choices, page reference, and a short cultural description.
+- Selecting a card retains the existing Folk bonus/penalty, perk, quirk, culture, and Homeland workflows.
+- Gnome remains constrained to the Gnome class when applicable.
+- Includes folk-art/ assets; upload that folder alongside the HTML file to GitHub Pages.
+- Matching Standalone and Owlbear releases are v0.5.5.
+
+---
+
 v0.5.4 — Paired version alignment with Owlbear. The 30×30 dropdown and 42×42 pop-out sheet controls are Owlbear-specific; standalone builder functionality is unchanged.
 
 v0.5.4 — Matching standalone builder release
