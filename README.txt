@@ -1,3 +1,13 @@
+# v0.5.7 - Matching visible versions and removing Offline v24 (2026-12-05)
+
+- Both Owlbear and Standalone are packaged at v0.5.7.
+- Updated Owlbear dropdown, pop-out, and embedded builder visible version text.
+- Updated standalone builder title and header version.
+- Removed "Offline v24" from builder titles and visible headers.
+- Character data, character-creation rules, and GitHub Pages manifest URLs otherwise unchanged from v0.5.6.
+
+---
+
 # v0.5.6 - Matching release (2026-12-05)
 
 - Release paired with Owlbear v0.5.6 hosting and manifest corrections.
