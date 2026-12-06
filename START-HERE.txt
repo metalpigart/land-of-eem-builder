@@ -1,3 +1,11 @@
+LAND OF EEM STANDALONE CHARACTER BUILDER v0.5.6
+
+GitHub Pages repository: https://github.com/metalpigart/land-of-eem-builder
+
+Upload all extracted files including index.html, item-catalog.js, and folk-art/ to the repository root.
+Publish main /(root) via Settings > Pages.
+The standalone does not require Owlbear Rodeo.
+
 OFFLINE BUILDER VERSION: 24
 
 LAND OF EEM CHARACTER BUILDER — OFFLINE EDITION

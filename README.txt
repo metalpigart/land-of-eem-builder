@@ -1,3 +1,11 @@
+# v0.5.6 - Matching release (2026-12-05)
+
+- Release paired with Owlbear v0.5.6 hosting and manifest corrections.
+- Standalone builder behavior and Folk portraits are unchanged from v0.5.5.
+- Deploy to the separate `metalpigart/land-of-eem-builder` repository, not the Owlbear repository.
+
+---
+
 # v0.5.5 — Illustrated Folk selection (2026-12-05)
 
 - Folk selection in the character builder now displays a grid of clickable portrait cards rather than a name-only selector.
