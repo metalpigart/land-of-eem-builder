@@ -1,3 +1,10 @@
+# v0.5.8 - Release alignment with Owlbear dropdown cache fix (2026-12-05)
+- Matching release, visible standalone version and title set to v0.5.8.
+- Standalone creation features and saved character formats unchanged.
+- Owlbear-specific fix: versioned script/module asset URLs prevent the dropdown from showing v0.5.4.
+
+---
+
 # v0.5.7 - Matching visible versions and removing Offline v24 (2026-12-05)
 
 - Both Owlbear and Standalone are packaged at v0.5.7.

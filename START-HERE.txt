@@ -1,4 +1,6 @@
-v0.5.7: Display version cleanup. Removed the visible Offline v24 label.
+v0.5.8: Matching release; standalone builder unchanged except visible version.
+
+v0.5.8: Display version cleanup. Removed the visible Offline v24 label.
 
 LAND OF EEM STANDALONE CHARACTER BUILDER v0.5.7
 
